@@ -216,3 +216,6 @@ body{background:var(--paper)}
  .visit-times strong{font-size:clamp(32px,9vw,46px)}
 }
 @media(prefers-reduced-motion:reduce){.image-button:hover{transform:none}}
+
+/* Full original-aspect church mark: never crop or grayscale. */
+.brand .foundery-full-logo{display:block;width:124px;height:auto;max-height:64px;object-fit:contain;background:transparent;border-radius:0;filter:none;box-shadow:none}.footer-brand .foundery-footer-logo{display:block;width:150px;height:auto;object-fit:contain;margin-bottom:12px}@media(max-width:760px){.brand .foundery-full-logo{width:108px;max-height:56px}}
